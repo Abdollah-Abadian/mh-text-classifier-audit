@@ -1,0 +1,12 @@
+Rows audited: 300
+Accuracy vs SILVER labels: 0.880
+Accuracy vs GOLD labels:   0.810  (n=300)
+Silver-vs-gold gap:        +0.070
+
+Per-source accuracy (vs silver):
+  clinic_blog          0.925  (n=107)
+  forum_a              0.935  (n=108)
+  forum_b              0.753  (n=85)
+
+Explanation agreement — correct preds: 0.224 | wrong preds: 0.218
+If these are close, explanations do NOT signal correctness — the TME-MH finding.
